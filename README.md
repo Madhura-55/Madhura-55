@@ -24,7 +24,7 @@ I build applied AI systems end to end: retrieval pipelines, LLM-backed services 
 - 🤖 **RAG chatbot for [Deligo](https://deligo.live):** FastAPI + ChromaDB microservice handling product info, order tracking and policy retrieval
 - 🔬 **Research:** few-shot fashion recognition (ConvNeXt-Tiny + Prototypical Networks), **76.74%** on DeepFashion2, beating a 72.8% ConvNeXt baseline
 - 🎥 **Low-light motion detection** using optical flow (senior design project)
-- <!-- EDIT: add one more with a number in it: hackathon rank, users, latency, accuracy -->
+ <!-- EDIT: add one more with a number in it: hackathon rank, users, latency, accuracy -->
 
 ## 🔥 Featured projects
 
